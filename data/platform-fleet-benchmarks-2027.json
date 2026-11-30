@@ -1,0 +1,1430 @@
+{
+  "generated_at": "2026-11-30T16:54:08Z",
+  "min_cohort": 10,
+  "platform_count": 9,
+  "total_verified_sites": 406,
+  "total_lighthouse_sites": 116,
+  "named_lighthouse_platforms": 6,
+  "named_lighthouse_sites": 108,
+  "overall": {
+    "n": 406,
+    "clean_html_n": 377,
+    "waf_blocked": {
+      "count": 29,
+      "pct": 7.1,
+      "ci_lo": 5.0,
+      "ci_hi": 10.1
+    },
+    "waf_http_403_count": 29,
+    "html_truncated": {
+      "count": 17,
+      "pct": 4.5,
+      "ci_lo": 2.8,
+      "ci_hi": 7.1
+    },
+    "median_fetch_ms": 1617.0,
+    "median_ai_score": 74.0,
+    "p25_ai_score": 64.0,
+    "p75_ai_score": 84.6,
+    "ai_ready_75plus": {
+      "count": 184,
+      "pct": 48.8,
+      "ci_lo": 43.8,
+      "ci_hi": 53.8
+    },
+    "has_local_business_schema": {
+      "count": 231,
+      "pct": 61.3,
+      "ci_lo": 56.3,
+      "ci_hi": 66.1
+    },
+    "missing_local_business_schema": {
+      "count": 146,
+      "pct": 38.7,
+      "ci_lo": 33.9,
+      "ci_hi": 43.7
+    },
+    "has_llms_txt": {
+      "count": 120,
+      "pct": 31.8,
+      "ci_lo": 27.3,
+      "ci_hi": 36.7
+    },
+    "search_ai_blocked": {
+      "count": 1,
+      "pct": 0.3,
+      "ci_lo": 0.0,
+      "ci_hi": 1.5
+    },
+    "has_booking_cta": {
+      "count": 177,
+      "pct": 46.9,
+      "ci_lo": 42.0,
+      "ci_hi": 52.0
+    },
+    "has_visible_phone": {
+      "count": 242,
+      "pct": 64.2,
+      "ci_lo": 59.2,
+      "ci_hi": 68.9
+    },
+    "median_raw_html_kb": 177.0,
+    "median_words_nojs": 1001.0,
+    "median_signal_ratio_pct": 3.24,
+    "median_organic_etv": 126.0,
+    "p75_organic_etv": 457.5,
+    "median_organic_keywords": 115.0,
+    "p75_organic_keywords": 351.0,
+    "zero_etv_count": 17,
+    "under_10_monthly_visits": {
+      "count": 95,
+      "pct": 23.4,
+      "ci_lo": 19.5,
+      "ci_hi": 27.8
+    },
+    "under_10_ranked_keywords": {
+      "count": 58,
+      "pct": 14.3,
+      "ci_lo": 11.2,
+      "ci_hi": 18.0
+    },
+    "lighthouse": {
+      "n": 116,
+      "median_mobile_lcp_sec": 7.2,
+      "p25_mobile_lcp_sec": 5.06,
+      "p75_mobile_lcp_sec": 10.38,
+      "good_lcp_2_5s": {
+        "count": 4,
+        "pct": 3.4,
+        "ci_lo": 1.3,
+        "ci_hi": 8.5
+      },
+      "slow_mobile_over_3s": {
+        "count": 109,
+        "pct": 94.0,
+        "ci_lo": 88.1,
+        "ci_hi": 97.0
+      },
+      "median_perf_score": 44.5,
+      "median_seo_score": 92.0,
+      "median_accessibility_score": 89.5
+    }
+  },
+  "verticals": [
+    {
+      "vertical": "therapists",
+      "label": "Private-practice therapists",
+      "platform_slugs": [
+        "brighter-vision"
+      ],
+      "n": 50,
+      "clean_html_n": 48,
+      "waf_blocked": {
+        "count": 2,
+        "pct": 4.0,
+        "ci_lo": 1.1,
+        "ci_hi": 13.5
+      },
+      "waf_http_403_count": 2,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.4
+      },
+      "median_fetch_ms": 1782.0,
+      "median_ai_score": 78.0,
+      "p25_ai_score": 74.0,
+      "p75_ai_score": 86.0,
+      "ai_ready_75plus": {
+        "count": 33,
+        "pct": 68.8,
+        "ci_lo": 54.7,
+        "ci_hi": 80.1
+      },
+      "has_local_business_schema": {
+        "count": 15,
+        "pct": 31.2,
+        "ci_lo": 19.9,
+        "ci_hi": 45.3
+      },
+      "missing_local_business_schema": {
+        "count": 33,
+        "pct": 68.8,
+        "ci_lo": 54.7,
+        "ci_hi": 80.1
+      },
+      "has_llms_txt": {
+        "count": 16,
+        "pct": 33.3,
+        "ci_lo": 21.7,
+        "ci_hi": 47.5
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.4
+      },
+      "has_booking_cta": {
+        "count": 43,
+        "pct": 89.6,
+        "ci_lo": 77.8,
+        "ci_hi": 95.5
+      },
+      "has_visible_phone": {
+        "count": 47,
+        "pct": 97.9,
+        "ci_lo": 89.1,
+        "ci_hi": 99.6
+      },
+      "median_raw_html_kb": 99.7,
+      "median_words_nojs": 886.0,
+      "median_signal_ratio_pct": 5.7,
+      "median_organic_etv": 251.3,
+      "p75_organic_etv": 369.3,
+      "median_organic_keywords": 248.0,
+      "p75_organic_keywords": 496.0,
+      "zero_etv_count": 0,
+      "under_10_monthly_visits": {
+        "count": 6,
+        "pct": 12.0,
+        "ci_lo": 5.6,
+        "ci_hi": 23.8
+      },
+      "under_10_ranked_keywords": {
+        "count": 2,
+        "pct": 4.0,
+        "ci_lo": 1.1,
+        "ci_hi": 13.5
+      },
+      "lighthouse": {
+        "n": 18,
+        "median_mobile_lcp_sec": 8.09,
+        "p25_mobile_lcp_sec": 6.98,
+        "p75_mobile_lcp_sec": 9.95,
+        "good_lcp_2_5s": {
+          "count": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "slow_mobile_over_3s": {
+          "count": 18,
+          "pct": 100.0,
+          "ci_lo": 82.4,
+          "ci_hi": 100.0
+        },
+        "median_perf_score": 46.5,
+        "median_seo_score": 92.0,
+        "median_accessibility_score": 82.0
+      }
+    },
+    {
+      "vertical": "med-spas",
+      "label": "Med spas and aesthetic clinics",
+      "platform_slugs": [
+        "patientgain"
+      ],
+      "n": 39,
+      "clean_html_n": 37,
+      "waf_blocked": {
+        "count": 2,
+        "pct": 5.1,
+        "ci_lo": 1.4,
+        "ci_hi": 16.9
+      },
+      "waf_http_403_count": 2,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 9.4
+      },
+      "median_fetch_ms": 1380.0,
+      "median_ai_score": 88.1,
+      "p25_ai_score": 86.1,
+      "p75_ai_score": 91.1,
+      "ai_ready_75plus": {
+        "count": 36,
+        "pct": 97.3,
+        "ci_lo": 86.2,
+        "ci_hi": 99.5
+      },
+      "has_local_business_schema": {
+        "count": 34,
+        "pct": 91.9,
+        "ci_lo": 78.7,
+        "ci_hi": 97.2
+      },
+      "missing_local_business_schema": {
+        "count": 3,
+        "pct": 8.1,
+        "ci_lo": 2.8,
+        "ci_hi": 21.3
+      },
+      "has_llms_txt": {
+        "count": 2,
+        "pct": 5.4,
+        "ci_lo": 1.5,
+        "ci_hi": 17.7
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 9.4
+      },
+      "has_booking_cta": {
+        "count": 35,
+        "pct": 94.6,
+        "ci_lo": 82.3,
+        "ci_hi": 98.5
+      },
+      "has_visible_phone": {
+        "count": 16,
+        "pct": 43.2,
+        "ci_lo": 28.7,
+        "ci_hi": 59.1
+      },
+      "median_raw_html_kb": 240.1,
+      "median_words_nojs": 1204.0,
+      "median_signal_ratio_pct": 3.25,
+      "median_organic_etv": 747.4,
+      "p75_organic_etv": 2104.6,
+      "median_organic_keywords": 680.0,
+      "p75_organic_keywords": 1343.0,
+      "zero_etv_count": 2,
+      "under_10_monthly_visits": {
+        "count": 2,
+        "pct": 5.1,
+        "ci_lo": 1.4,
+        "ci_hi": 16.9
+      },
+      "under_10_ranked_keywords": {
+        "count": 2,
+        "pct": 5.1,
+        "ci_lo": 1.4,
+        "ci_hi": 16.9
+      },
+      "lighthouse": null
+    },
+    {
+      "vertical": "trades",
+      "label": "Home services and contractors",
+      "platform_slugs": [
+        "scorpion"
+      ],
+      "n": 17,
+      "clean_html_n": 0,
+      "waf_blocked": {
+        "count": 17,
+        "pct": 100.0,
+        "ci_lo": 81.6,
+        "ci_hi": 100.0
+      },
+      "waf_http_403_count": 17,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "median_fetch_ms": 0.0,
+      "median_ai_score": 0.0,
+      "p25_ai_score": 0.0,
+      "p75_ai_score": 0.0,
+      "ai_ready_75plus": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_local_business_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "missing_local_business_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_llms_txt": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_booking_cta": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_visible_phone": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "median_raw_html_kb": 0.0,
+      "median_words_nojs": 0.0,
+      "median_signal_ratio_pct": 0.0,
+      "median_organic_etv": 156.7,
+      "p75_organic_etv": 459.7,
+      "median_organic_keywords": 160.0,
+      "p75_organic_keywords": 691.0,
+      "zero_etv_count": 2,
+      "under_10_monthly_visits": {
+        "count": 5,
+        "pct": 29.4,
+        "ci_lo": 13.3,
+        "ci_hi": 53.1
+      },
+      "under_10_ranked_keywords": {
+        "count": 3,
+        "pct": 17.6,
+        "ci_lo": 6.2,
+        "ci_hi": 41.0
+      },
+      "lighthouse": null
+    },
+    {
+      "vertical": "business",
+      "label": "Small business website builders",
+      "platform_slugs": [
+        "godaddy",
+        "showit",
+        "squarespace",
+        "webflow",
+        "wix",
+        "wordpress"
+      ],
+      "n": 300,
+      "clean_html_n": 292,
+      "waf_blocked": {
+        "count": 8,
+        "pct": 2.7,
+        "ci_lo": 1.4,
+        "ci_hi": 5.2
+      },
+      "waf_http_403_count": 8,
+      "html_truncated": {
+        "count": 17,
+        "pct": 5.8,
+        "ci_lo": 3.7,
+        "ci_hi": 9.1
+      },
+      "median_fetch_ms": 1636.0,
+      "median_ai_score": 71.4,
+      "p25_ai_score": 61.0,
+      "p75_ai_score": 80.2,
+      "ai_ready_75plus": {
+        "count": 115,
+        "pct": 39.4,
+        "ci_lo": 34.0,
+        "ci_hi": 45.1
+      },
+      "has_local_business_schema": {
+        "count": 182,
+        "pct": 62.3,
+        "ci_lo": 56.6,
+        "ci_hi": 67.7
+      },
+      "missing_local_business_schema": {
+        "count": 110,
+        "pct": 37.7,
+        "ci_lo": 32.3,
+        "ci_hi": 43.4
+      },
+      "has_llms_txt": {
+        "count": 102,
+        "pct": 34.9,
+        "ci_lo": 29.7,
+        "ci_hi": 40.6
+      },
+      "search_ai_blocked": {
+        "count": 1,
+        "pct": 0.3,
+        "ci_lo": 0.1,
+        "ci_hi": 1.9
+      },
+      "has_booking_cta": {
+        "count": 99,
+        "pct": 33.9,
+        "ci_lo": 28.7,
+        "ci_hi": 39.5
+      },
+      "has_visible_phone": {
+        "count": 179,
+        "pct": 61.3,
+        "ci_lo": 55.6,
+        "ci_hi": 66.7
+      },
+      "median_raw_html_kb": 177.8,
+      "median_words_nojs": 911.0,
+      "median_signal_ratio_pct": 2.68,
+      "median_organic_etv": 83.0,
+      "p75_organic_etv": 302.1,
+      "median_organic_keywords": 72.0,
+      "p75_organic_keywords": 244.0,
+      "zero_etv_count": 13,
+      "under_10_monthly_visits": {
+        "count": 82,
+        "pct": 27.3,
+        "ci_lo": 22.6,
+        "ci_hi": 32.6
+      },
+      "under_10_ranked_keywords": {
+        "count": 51,
+        "pct": 17.0,
+        "ci_lo": 13.2,
+        "ci_hi": 21.7
+      },
+      "lighthouse": {
+        "n": 95,
+        "median_mobile_lcp_sec": 7.03,
+        "p25_mobile_lcp_sec": 4.92,
+        "p75_mobile_lcp_sec": 11.34,
+        "good_lcp_2_5s": {
+          "count": 2,
+          "pct": 2.1,
+          "ci_lo": 0.6,
+          "ci_hi": 7.4
+        },
+        "slow_mobile_over_3s": {
+          "count": 90,
+          "pct": 94.7,
+          "ci_lo": 88.3,
+          "ci_hi": 97.7
+        },
+        "median_perf_score": 43.0,
+        "median_seo_score": 100.0,
+        "median_accessibility_score": 91.0
+      }
+    }
+  ],
+  "platforms": [
+    {
+      "slug": "brighter-vision",
+      "name": "Brighter Vision",
+      "vertical": "therapists",
+      "category": "vertical",
+      "n": 50,
+      "clean_html_n": 48,
+      "waf_blocked": {
+        "count": 2,
+        "pct": 4.0,
+        "ci_lo": 1.1,
+        "ci_hi": 13.5
+      },
+      "waf_http_403_count": 2,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.4
+      },
+      "median_fetch_ms": 1782.0,
+      "median_ai_score": 78.0,
+      "p25_ai_score": 74.0,
+      "p75_ai_score": 86.0,
+      "ai_ready_75plus": {
+        "count": 33,
+        "pct": 68.8,
+        "ci_lo": 54.7,
+        "ci_hi": 80.1
+      },
+      "has_local_business_schema": {
+        "count": 15,
+        "pct": 31.2,
+        "ci_lo": 19.9,
+        "ci_hi": 45.3
+      },
+      "missing_local_business_schema": {
+        "count": 33,
+        "pct": 68.8,
+        "ci_lo": 54.7,
+        "ci_hi": 80.1
+      },
+      "has_llms_txt": {
+        "count": 16,
+        "pct": 33.3,
+        "ci_lo": 21.7,
+        "ci_hi": 47.5
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.4
+      },
+      "has_booking_cta": {
+        "count": 43,
+        "pct": 89.6,
+        "ci_lo": 77.8,
+        "ci_hi": 95.5
+      },
+      "has_visible_phone": {
+        "count": 47,
+        "pct": 97.9,
+        "ci_lo": 89.1,
+        "ci_hi": 99.6
+      },
+      "median_raw_html_kb": 99.7,
+      "median_words_nojs": 886.0,
+      "median_signal_ratio_pct": 5.7,
+      "median_organic_etv": 251.3,
+      "p75_organic_etv": 369.3,
+      "median_organic_keywords": 248.0,
+      "p75_organic_keywords": 496.0,
+      "zero_etv_count": 0,
+      "under_10_monthly_visits": {
+        "count": 6,
+        "pct": 12.0,
+        "ci_lo": 5.6,
+        "ci_hi": 23.8
+      },
+      "under_10_ranked_keywords": {
+        "count": 2,
+        "pct": 4.0,
+        "ci_lo": 1.1,
+        "ci_hi": 13.5
+      },
+      "lighthouse": {
+        "n": 18,
+        "median_mobile_lcp_sec": 8.09,
+        "p25_mobile_lcp_sec": 6.98,
+        "p75_mobile_lcp_sec": 9.95,
+        "good_lcp_2_5s": {
+          "count": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "slow_mobile_over_3s": {
+          "count": 18,
+          "pct": 100.0,
+          "ci_lo": 82.4,
+          "ci_hi": 100.0
+        },
+        "median_perf_score": 46.5,
+        "median_seo_score": 92.0,
+        "median_accessibility_score": 82.0
+      }
+    },
+    {
+      "slug": "patientgain",
+      "name": "PatientGain",
+      "vertical": "med-spas",
+      "category": "vertical",
+      "n": 39,
+      "clean_html_n": 37,
+      "waf_blocked": {
+        "count": 2,
+        "pct": 5.1,
+        "ci_lo": 1.4,
+        "ci_hi": 16.9
+      },
+      "waf_http_403_count": 2,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 9.4
+      },
+      "median_fetch_ms": 1380.0,
+      "median_ai_score": 88.1,
+      "p25_ai_score": 86.1,
+      "p75_ai_score": 91.1,
+      "ai_ready_75plus": {
+        "count": 36,
+        "pct": 97.3,
+        "ci_lo": 86.2,
+        "ci_hi": 99.5
+      },
+      "has_local_business_schema": {
+        "count": 34,
+        "pct": 91.9,
+        "ci_lo": 78.7,
+        "ci_hi": 97.2
+      },
+      "missing_local_business_schema": {
+        "count": 3,
+        "pct": 8.1,
+        "ci_lo": 2.8,
+        "ci_hi": 21.3
+      },
+      "has_llms_txt": {
+        "count": 2,
+        "pct": 5.4,
+        "ci_lo": 1.5,
+        "ci_hi": 17.7
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 9.4
+      },
+      "has_booking_cta": {
+        "count": 35,
+        "pct": 94.6,
+        "ci_lo": 82.3,
+        "ci_hi": 98.5
+      },
+      "has_visible_phone": {
+        "count": 16,
+        "pct": 43.2,
+        "ci_lo": 28.7,
+        "ci_hi": 59.1
+      },
+      "median_raw_html_kb": 240.1,
+      "median_words_nojs": 1204.0,
+      "median_signal_ratio_pct": 3.25,
+      "median_organic_etv": 747.4,
+      "p75_organic_etv": 2104.6,
+      "median_organic_keywords": 680.0,
+      "p75_organic_keywords": 1343.0,
+      "zero_etv_count": 2,
+      "under_10_monthly_visits": {
+        "count": 2,
+        "pct": 5.1,
+        "ci_lo": 1.4,
+        "ci_hi": 16.9
+      },
+      "under_10_ranked_keywords": {
+        "count": 2,
+        "pct": 5.1,
+        "ci_lo": 1.4,
+        "ci_hi": 16.9
+      },
+      "lighthouse": null
+    },
+    {
+      "slug": "scorpion",
+      "name": "Scorpion",
+      "vertical": "trades",
+      "category": "vertical",
+      "n": 17,
+      "clean_html_n": 0,
+      "waf_blocked": {
+        "count": 17,
+        "pct": 100.0,
+        "ci_lo": 81.6,
+        "ci_hi": 100.0
+      },
+      "waf_http_403_count": 17,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "median_fetch_ms": 0.0,
+      "median_ai_score": 0.0,
+      "p25_ai_score": 0.0,
+      "p75_ai_score": 0.0,
+      "ai_ready_75plus": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_local_business_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "missing_local_business_schema": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_llms_txt": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_booking_cta": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "has_visible_phone": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "median_raw_html_kb": 0.0,
+      "median_words_nojs": 0.0,
+      "median_signal_ratio_pct": 0.0,
+      "median_organic_etv": 156.7,
+      "p75_organic_etv": 459.7,
+      "median_organic_keywords": 160.0,
+      "p75_organic_keywords": 691.0,
+      "zero_etv_count": 2,
+      "under_10_monthly_visits": {
+        "count": 5,
+        "pct": 29.4,
+        "ci_lo": 13.3,
+        "ci_hi": 53.1
+      },
+      "under_10_ranked_keywords": {
+        "count": 3,
+        "pct": 17.6,
+        "ci_lo": 6.2,
+        "ci_hi": 41.0
+      },
+      "lighthouse": null
+    },
+    {
+      "slug": "godaddy",
+      "name": "GoDaddy",
+      "vertical": "business",
+      "category": "builder",
+      "n": 50,
+      "clean_html_n": 50,
+      "waf_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "waf_http_403_count": 0,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "median_fetch_ms": 1696.0,
+      "median_ai_score": 72.7,
+      "p25_ai_score": 66.7,
+      "p75_ai_score": 78.3,
+      "ai_ready_75plus": {
+        "count": 20,
+        "pct": 40.0,
+        "ci_lo": 27.6,
+        "ci_hi": 53.8
+      },
+      "has_local_business_schema": {
+        "count": 47,
+        "pct": 94.0,
+        "ci_lo": 83.8,
+        "ci_hi": 97.9
+      },
+      "missing_local_business_schema": {
+        "count": 3,
+        "pct": 6.0,
+        "ci_lo": 2.1,
+        "ci_hi": 16.2
+      },
+      "has_llms_txt": {
+        "count": 35,
+        "pct": 70.0,
+        "ci_lo": 56.2,
+        "ci_hi": 80.9
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "has_booking_cta": {
+        "count": 10,
+        "pct": 20.0,
+        "ci_lo": 11.2,
+        "ci_hi": 33.0
+      },
+      "has_visible_phone": {
+        "count": 43,
+        "pct": 86.0,
+        "ci_lo": 73.8,
+        "ci_hi": 93.0
+      },
+      "median_raw_html_kb": 145.8,
+      "median_words_nojs": 395.0,
+      "median_signal_ratio_pct": 1.67,
+      "median_organic_etv": 7.1,
+      "p75_organic_etv": 88.9,
+      "median_organic_keywords": 19.0,
+      "p75_organic_keywords": 60.0,
+      "zero_etv_count": 4,
+      "under_10_monthly_visits": {
+        "count": 28,
+        "pct": 56.0,
+        "ci_lo": 42.3,
+        "ci_hi": 68.8
+      },
+      "under_10_ranked_keywords": {
+        "count": 16,
+        "pct": 32.0,
+        "ci_lo": 20.8,
+        "ci_hi": 45.8
+      },
+      "lighthouse": null
+    },
+    {
+      "slug": "showit",
+      "name": "Showit",
+      "vertical": "business",
+      "category": "builder",
+      "n": 50,
+      "clean_html_n": 50,
+      "waf_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "waf_http_403_count": 0,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "median_fetch_ms": 846.0,
+      "median_ai_score": 57.0,
+      "p25_ai_score": 52.5,
+      "p75_ai_score": 61.3,
+      "ai_ready_75plus": {
+        "count": 3,
+        "pct": 6.0,
+        "ci_lo": 2.1,
+        "ci_hi": 16.2
+      },
+      "has_local_business_schema": {
+        "count": 4,
+        "pct": 8.0,
+        "ci_lo": 3.2,
+        "ci_hi": 18.8
+      },
+      "missing_local_business_schema": {
+        "count": 46,
+        "pct": 92.0,
+        "ci_lo": 81.2,
+        "ci_hi": 96.8
+      },
+      "has_llms_txt": {
+        "count": 2,
+        "pct": 4.0,
+        "ci_lo": 1.1,
+        "ci_hi": 13.5
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "has_booking_cta": {
+        "count": 10,
+        "pct": 20.0,
+        "ci_lo": 11.2,
+        "ci_hi": 33.0
+      },
+      "has_visible_phone": {
+        "count": 8,
+        "pct": 16.0,
+        "ci_lo": 8.3,
+        "ci_hi": 28.5
+      },
+      "median_raw_html_kb": 162.9,
+      "median_words_nojs": 645.0,
+      "median_signal_ratio_pct": 2.29,
+      "median_organic_etv": 194.7,
+      "p75_organic_etv": 645.4,
+      "median_organic_keywords": 239.0,
+      "p75_organic_keywords": 574.0,
+      "zero_etv_count": 0,
+      "under_10_monthly_visits": {
+        "count": 7,
+        "pct": 14.0,
+        "ci_lo": 7.0,
+        "ci_hi": 26.2
+      },
+      "under_10_ranked_keywords": {
+        "count": 3,
+        "pct": 6.0,
+        "ci_lo": 2.1,
+        "ci_hi": 16.2
+      },
+      "lighthouse": {
+        "n": 18,
+        "median_mobile_lcp_sec": 7.21,
+        "p25_mobile_lcp_sec": 5.93,
+        "p75_mobile_lcp_sec": 9.0,
+        "good_lcp_2_5s": {
+          "count": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "slow_mobile_over_3s": {
+          "count": 18,
+          "pct": 100.0,
+          "ci_lo": 82.4,
+          "ci_hi": 100.0
+        },
+        "median_perf_score": 47.0,
+        "median_seo_score": 96.0,
+        "median_accessibility_score": 76.5
+      }
+    },
+    {
+      "slug": "squarespace",
+      "name": "Squarespace",
+      "vertical": "business",
+      "category": "builder",
+      "n": 50,
+      "clean_html_n": 50,
+      "waf_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "waf_http_403_count": 0,
+      "html_truncated": {
+        "count": 7,
+        "pct": 14.0,
+        "ci_lo": 7.0,
+        "ci_hi": 26.2
+      },
+      "median_fetch_ms": 1872.0,
+      "median_ai_score": 73.0,
+      "p25_ai_score": 65.5,
+      "p75_ai_score": 77.3,
+      "ai_ready_75plus": {
+        "count": 22,
+        "pct": 44.0,
+        "ci_lo": 31.2,
+        "ci_hi": 57.7
+      },
+      "has_local_business_schema": {
+        "count": 42,
+        "pct": 84.0,
+        "ci_lo": 71.5,
+        "ci_hi": 91.7
+      },
+      "missing_local_business_schema": {
+        "count": 8,
+        "pct": 16.0,
+        "ci_lo": 8.3,
+        "ci_hi": 28.5
+      },
+      "has_llms_txt": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "search_ai_blocked": {
+        "count": 1,
+        "pct": 2.0,
+        "ci_lo": 0.4,
+        "ci_hi": 10.5
+      },
+      "has_booking_cta": {
+        "count": 14,
+        "pct": 28.0,
+        "ci_lo": 17.5,
+        "ci_hi": 41.7
+      },
+      "has_visible_phone": {
+        "count": 19,
+        "pct": 38.0,
+        "ci_lo": 25.9,
+        "ci_hi": 51.8
+      },
+      "median_raw_html_kb": 285.5,
+      "median_words_nojs": 3264.0,
+      "median_signal_ratio_pct": 6.72,
+      "median_organic_etv": 171.5,
+      "p75_organic_etv": 559.5,
+      "median_organic_keywords": 146.0,
+      "p75_organic_keywords": 322.0,
+      "zero_etv_count": 2,
+      "under_10_monthly_visits": {
+        "count": 6,
+        "pct": 12.0,
+        "ci_lo": 5.6,
+        "ci_hi": 23.8
+      },
+      "under_10_ranked_keywords": {
+        "count": 4,
+        "pct": 8.0,
+        "ci_lo": 3.2,
+        "ci_hi": 18.8
+      },
+      "lighthouse": {
+        "n": 18,
+        "median_mobile_lcp_sec": 13.21,
+        "p25_mobile_lcp_sec": 8.21,
+        "p75_mobile_lcp_sec": 16.14,
+        "good_lcp_2_5s": {
+          "count": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "slow_mobile_over_3s": {
+          "count": 18,
+          "pct": 100.0,
+          "ci_lo": 82.4,
+          "ci_hi": 100.0
+        },
+        "median_perf_score": 39.5,
+        "median_seo_score": 92.0,
+        "median_accessibility_score": 94.0
+      }
+    },
+    {
+      "slug": "webflow",
+      "name": "Webflow",
+      "vertical": "business",
+      "category": "builder",
+      "n": 50,
+      "clean_html_n": 50,
+      "waf_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "waf_http_403_count": 0,
+      "html_truncated": {
+        "count": 1,
+        "pct": 2.0,
+        "ci_lo": 0.4,
+        "ci_hi": 10.5
+      },
+      "median_fetch_ms": 1608.0,
+      "median_ai_score": 80.3,
+      "p25_ai_score": 63.2,
+      "p75_ai_score": 88.2,
+      "ai_ready_75plus": {
+        "count": 31,
+        "pct": 62.0,
+        "ci_lo": 48.2,
+        "ci_hi": 74.1
+      },
+      "has_local_business_schema": {
+        "count": 29,
+        "pct": 58.0,
+        "ci_lo": 44.2,
+        "ci_hi": 70.6
+      },
+      "missing_local_business_schema": {
+        "count": 21,
+        "pct": 42.0,
+        "ci_lo": 29.4,
+        "ci_hi": 55.8
+      },
+      "has_llms_txt": {
+        "count": 10,
+        "pct": 20.0,
+        "ci_lo": 11.2,
+        "ci_hi": 33.0
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "has_booking_cta": {
+        "count": 25,
+        "pct": 50.0,
+        "ci_lo": 36.6,
+        "ci_hi": 63.4
+      },
+      "has_visible_phone": {
+        "count": 38,
+        "pct": 76.0,
+        "ci_lo": 62.6,
+        "ci_hi": 85.7
+      },
+      "median_raw_html_kb": 70.0,
+      "median_words_nojs": 824.0,
+      "median_signal_ratio_pct": 8.45,
+      "median_organic_etv": 75.9,
+      "p75_organic_etv": 323.1,
+      "median_organic_keywords": 62.0,
+      "p75_organic_keywords": 192.0,
+      "zero_etv_count": 2,
+      "under_10_monthly_visits": {
+        "count": 12,
+        "pct": 24.0,
+        "ci_lo": 14.3,
+        "ci_hi": 37.4
+      },
+      "under_10_ranked_keywords": {
+        "count": 9,
+        "pct": 18.0,
+        "ci_lo": 9.8,
+        "ci_hi": 30.8
+      },
+      "lighthouse": {
+        "n": 18,
+        "median_mobile_lcp_sec": 5.46,
+        "p25_mobile_lcp_sec": 4.4,
+        "p75_mobile_lcp_sec": 9.17,
+        "good_lcp_2_5s": {
+          "count": 2,
+          "pct": 11.1,
+          "ci_lo": 3.1,
+          "ci_hi": 32.8
+        },
+        "slow_mobile_over_3s": {
+          "count": 16,
+          "pct": 88.9,
+          "ci_lo": 67.2,
+          "ci_hi": 96.9
+        },
+        "median_perf_score": 44.5,
+        "median_seo_score": 100.0,
+        "median_accessibility_score": 90.0
+      }
+    },
+    {
+      "slug": "wix",
+      "name": "Wix",
+      "vertical": "business",
+      "category": "builder",
+      "n": 50,
+      "clean_html_n": 50,
+      "waf_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "waf_http_403_count": 0,
+      "html_truncated": {
+        "count": 9,
+        "pct": 18.0,
+        "ci_lo": 9.8,
+        "ci_hi": 30.8
+      },
+      "median_fetch_ms": 2652.0,
+      "median_ai_score": 76.2,
+      "p25_ai_score": 71.8,
+      "p75_ai_score": 83.1,
+      "ai_ready_75plus": {
+        "count": 26,
+        "pct": 52.0,
+        "ci_lo": 38.5,
+        "ci_hi": 65.2
+      },
+      "has_local_business_schema": {
+        "count": 48,
+        "pct": 96.0,
+        "ci_lo": 86.5,
+        "ci_hi": 98.9
+      },
+      "missing_local_business_schema": {
+        "count": 2,
+        "pct": 4.0,
+        "ci_lo": 1.1,
+        "ci_hi": 13.5
+      },
+      "has_llms_txt": {
+        "count": 48,
+        "pct": 96.0,
+        "ci_lo": 86.5,
+        "ci_hi": 98.9
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 7.1
+      },
+      "has_booking_cta": {
+        "count": 24,
+        "pct": 48.0,
+        "ci_lo": 34.8,
+        "ci_hi": 61.5
+      },
+      "has_visible_phone": {
+        "count": 44,
+        "pct": 88.0,
+        "ci_lo": 76.2,
+        "ci_hi": 94.4
+      },
+      "median_raw_html_kb": 963.2,
+      "median_words_nojs": 1713.0,
+      "median_signal_ratio_pct": 1.67,
+      "median_organic_etv": 80.0,
+      "p75_organic_etv": 159.6,
+      "median_organic_keywords": 40.0,
+      "p75_organic_keywords": 102.0,
+      "zero_etv_count": 1,
+      "under_10_monthly_visits": {
+        "count": 14,
+        "pct": 28.0,
+        "ci_lo": 17.5,
+        "ci_hi": 41.7
+      },
+      "under_10_ranked_keywords": {
+        "count": 10,
+        "pct": 20.0,
+        "ci_lo": 11.2,
+        "ci_hi": 33.0
+      },
+      "lighthouse": {
+        "n": 18,
+        "median_mobile_lcp_sec": 6.37,
+        "p25_mobile_lcp_sec": 5.24,
+        "p75_mobile_lcp_sec": 8.41,
+        "good_lcp_2_5s": {
+          "count": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "slow_mobile_over_3s": {
+          "count": 16,
+          "pct": 88.9,
+          "ci_lo": 67.2,
+          "ci_hi": 96.9
+        },
+        "median_perf_score": 37.5,
+        "median_seo_score": 100.0,
+        "median_accessibility_score": 96.0
+      }
+    },
+    {
+      "slug": "wordpress",
+      "name": "WordPress",
+      "vertical": "business",
+      "category": "builder",
+      "n": 50,
+      "clean_html_n": 42,
+      "waf_blocked": {
+        "count": 8,
+        "pct": 16.0,
+        "ci_lo": 8.3,
+        "ci_hi": 28.5
+      },
+      "waf_http_403_count": 8,
+      "html_truncated": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 8.4
+      },
+      "median_fetch_ms": 768.0,
+      "median_ai_score": 65.5,
+      "p25_ai_score": 58.2,
+      "p75_ai_score": 77.1,
+      "ai_ready_75plus": {
+        "count": 13,
+        "pct": 31.0,
+        "ci_lo": 19.1,
+        "ci_hi": 46.0
+      },
+      "has_local_business_schema": {
+        "count": 12,
+        "pct": 28.6,
+        "ci_lo": 17.2,
+        "ci_hi": 43.6
+      },
+      "missing_local_business_schema": {
+        "count": 30,
+        "pct": 71.4,
+        "ci_lo": 56.4,
+        "ci_hi": 82.8
+      },
+      "has_llms_txt": {
+        "count": 7,
+        "pct": 16.7,
+        "ci_lo": 8.3,
+        "ci_hi": 30.6
+      },
+      "search_ai_blocked": {
+        "count": 0,
+        "pct": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 8.4
+      },
+      "has_booking_cta": {
+        "count": 16,
+        "pct": 38.1,
+        "ci_lo": 25.0,
+        "ci_hi": 53.2
+      },
+      "has_visible_phone": {
+        "count": 27,
+        "pct": 64.3,
+        "ci_lo": 49.2,
+        "ci_hi": 77.0
+      },
+      "median_raw_html_kb": 149.8,
+      "median_words_nojs": 890.0,
+      "median_signal_ratio_pct": 3.92,
+      "median_organic_etv": 89.4,
+      "p75_organic_etv": 253.2,
+      "median_organic_keywords": 91.0,
+      "p75_organic_keywords": 275.0,
+      "zero_etv_count": 4,
+      "under_10_monthly_visits": {
+        "count": 15,
+        "pct": 30.0,
+        "ci_lo": 19.1,
+        "ci_hi": 43.8
+      },
+      "under_10_ranked_keywords": {
+        "count": 9,
+        "pct": 18.0,
+        "ci_lo": 9.8,
+        "ci_hi": 30.8
+      },
+      "lighthouse": {
+        "n": 18,
+        "median_mobile_lcp_sec": 5.27,
+        "p25_mobile_lcp_sec": 4.4,
+        "p75_mobile_lcp_sec": 10.61,
+        "good_lcp_2_5s": {
+          "count": 0,
+          "pct": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 17.6
+        },
+        "slow_mobile_over_3s": {
+          "count": 17,
+          "pct": 94.4,
+          "ci_lo": 74.2,
+          "ci_hi": 99.0
+        },
+        "median_perf_score": 51.0,
+        "median_seo_score": 92.0,
+        "median_accessibility_score": 87.5
+      }
+    }
+  ]
+}
