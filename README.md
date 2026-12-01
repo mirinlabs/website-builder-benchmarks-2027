@@ -5,6 +5,7 @@
 Anonymized live benchmark of **406 verified U.S. websites across 9 website platforms** (377 clean HTML audits and 116 completed mobile Lighthouse runs), published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
 - **Interactive Visual Report:** [9 Website Platforms, Tested Live](https://mirin.com/research/website-builder-benchmarks-2027)
+- **Technical Summaries (Canonical to Mirin Research):** [Dev.to (406-Site Breakdown)](https://dev.to/mirinlabs/we-audited-406-live-websites-across-9-website-builders-94-missed-3s-mobile-lcp-mirin-research-cbd) · [Hashnode (Mirin Research Blog)](https://mirinlabs.hashnode.dev/9-website-platforms-tested-live-2027-website-builder-benchmarks-406-site-mirin-research-audit)
 - **Companion Reports:**
   - [Can AI Search Actually Read Local Websites? (1,063 sites)](https://mirin.com/research/local-business-ai-search-readability-2027) ([open dataset](https://github.com/mirinlabs/ai-search-readability-benchmark-2027))
   - [The 10-Second Waiting Room: Why Therapy Websites Lose Mobile Clients (170 sites)](https://mirin.com/research/state-of-therapist-websites-2027) ([open dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027))
