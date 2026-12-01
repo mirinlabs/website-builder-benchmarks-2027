@@ -1,5 +1,7 @@
 # 9 Website Platforms, Tested Live (2027 Open Dataset)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24702297.svg)](https://doi.org/10.5281/zenodo.24702297) · [Figshare Mirror (`10.6084/m9.figshare.35165824`)](https://doi.org/10.6084/m9.figshare.35165824) · [Harvard Dataverse (`10.7910/DVN/77POMS`)](https://doi.org/10.7910/DVN/77POMS)
+
 Anonymized live benchmark of **406 verified U.S. websites across 9 website platforms** (377 clean HTML audits and 116 completed mobile Lighthouse runs), published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
 - **Interactive Visual Report:** [9 Website Platforms, Tested Live](https://mirin.com/research/website-builder-benchmarks-2027)
